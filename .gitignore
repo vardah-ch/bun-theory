@@ -54,3 +54,6 @@ next-env.d.ts
 
 # screenshots written by the e2e test scripts
 /*.png
+
+# local agent notes
+AGENTS.md
