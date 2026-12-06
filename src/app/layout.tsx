@@ -23,8 +23,10 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
-  openGraph: { type: "website", siteName: "BUN THEORY", images: ["/photos/the-classic.jpg"] },
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://bun-theory-six.vercel.app"),
+  openGraph: { type: "website", siteName: "BUN THEORY", images: ["/og-image.jpg"] },
+  twitter: { card: "summary_large_image", images: ["/og-image.jpg"] },
+  manifest: "/manifest.json",
   title: {
     default: "BUN THEORY — Burgers, studied obsessively",
     template: "%s · BUN THEORY",

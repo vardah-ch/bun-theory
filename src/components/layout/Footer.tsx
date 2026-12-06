@@ -77,6 +77,10 @@ export function Footer({ content }: { content: SiteContent }) {
           <Link href="/menu" className="rounded-full bg-fire px-7 py-4 text-sm font-semibold uppercase tracking-wide text-ink hover:bg-cream">
             Order now
           </Link>
+          <nav aria-label="Legal" className="type-annot flex gap-5 text-cream/60">
+            <Link href="/privacy" className="hover:text-fire">Privacy</Link>
+            <Link href="/terms" className="hover:text-fire">Terms</Link>
+          </nav>
           <p className="type-annot text-cream/40">© {b.name}. Sample content for demo purposes.</p>
         </div>
       </div>
