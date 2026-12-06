@@ -3,6 +3,7 @@ import { Big_Shoulders, Instrument_Sans, JetBrains_Mono } from "next/font/google
 import { Suspense } from "react";
 import "./globals.css";
 import { Banner } from "@/components/layout/Banner";
+import { CookieNotice } from "@/components/layout/CookieNotice";
 import { getSiteContent } from "@/lib/data/catalog";
 
 const display = Big_Shoulders({
@@ -54,6 +55,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <BannerSlot />
         </Suspense>
         {children}
+        <CookieNotice />
       </body>
     </html>
   );
